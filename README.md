@@ -1,4 +1,4 @@
-### Hi, I'm Philip 👋
+### Hi, I'm Philip 
 
 CS student building backend and AI infrastructure, mostly the reliability side: what happens when agents crash, retry, or need a human to sign off.
 
