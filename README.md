@@ -1,13 +1,12 @@
-### Hi, I'm Philip 
+### Hi, I'm Philip
 
 CS student building backend and AI infrastructure, mostly the reliability side: what happens when agents crash, retry, or need a human to sign off.
 
-**Building now**
+**Projects**
 
-- [agent-runtime](https://github.com/philxlz06/agent-runtime): durable execution engine for AI agents on Postgres. Crash a worker mid-task and the run resumes without repeating side effects. [Live demo →](https://runtime.philx.dev)
+- **[incident-agent](https://github.com/philxlz06/incident-agent)**: AI on-call agent that investigates outages and applies a fix only after a human approves. Diagnosed 12/12 injected outages on an end-to-end eval, where a single prompt with the same inputs got 9/12. Runs on agent-runtime.
+- **[agent-runtime](https://github.com/philxlz06/agent-runtime)**: durable execution engine for AI agents on Postgres. Crash a worker mid-task and the run resumes without repeating side effects. [Live demo →](https://runtime.philx.dev)
 
-**Next:** an incident-response agent that runs on top of it.
+**Stack:** Python · asyncio · Postgres · FastAPI · Docker · Prometheus · GitHub Actions · AWS · Claude API
 
-**Stack:** Python · asyncio · Postgres · FastAPI · Docker · GitHub Actions · AWS
-
-📫 [philx.dev](https://philx.dev) · [LinkedIn](https://www.linkedin.com/in/philip-shaji-baby-499893331)
+📫 [philx.dev](https://philx.dev) · [LinkedIn](<your LinkedIn URL>)
